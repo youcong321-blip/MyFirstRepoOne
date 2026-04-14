@@ -1,0 +1,15 @@
+# Keil 编译生成的临时文件
+*.obj
+*.lst
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.sct
+*.lnp
+*.plg
+*.uvguix
+*.log
+Thumbs.db
+.DS_Store
